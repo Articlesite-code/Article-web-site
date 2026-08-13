@@ -1,0 +1,685 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #f3efe7;
+    color: #171716;
+
+    font-family: "DM Sans", sans-serif;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+
+/* =========================================
+   NAVIGATION
+========================================= */
+
+.article-nav {
+    height: 75px;
+
+    padding: 0 6vw;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    position: absolute;
+
+    top: 0;
+    left: 0;
+
+    width: 100%;
+
+    z-index: 20;
+
+    color: white;
+
+    border-bottom:
+        1px solid rgba(255,255,255,.18);
+}
+
+.back {
+    font-size: 8px;
+
+    letter-spacing: 2px;
+
+    transition: .3s;
+}
+
+.back:hover {
+    color: #d4aa86;
+}
+
+.nav-title {
+    font-family:
+        "Playfair Display",
+        serif;
+
+    font-size: 18px;
+
+    text-align: center;
+}
+
+.nav-title span {
+    display: block;
+
+    margin-top: 3px;
+
+    font-family: "DM Sans", sans-serif;
+
+    font-size: 6px;
+
+    letter-spacing: 3px;
+
+    opacity: .6;
+}
+
+.nav-number {
+    font-size: 8px;
+
+    letter-spacing: 2px;
+
+    opacity: .7;
+}
+
+
+/* =========================================
+   HERO
+========================================= */
+
+.article-hero {
+    height: 100vh;
+    min-height: 700px;
+
+    position: relative;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+
+    color: white;
+
+    overflow: hidden;
+
+    background:
+        linear-gradient(
+            135deg,
+            #574c3e,
+            #9d8267,
+            #2f2923
+        );
+}
+
+.hero-background {
+    position: absolute;
+
+    inset: 0;
+
+    background:
+        radial-gradient(
+            circle at 50% 45%,
+            rgba(220,185,145,.18),
+            transparent 45%
+        );
+}
+
+.hero-pattern {
+    position: absolute;
+
+    inset: 0;
+
+    opacity: .15;
+
+    background-image:
+        linear-gradient(
+            45deg,
+            transparent 48%,
+            rgba(255,255,255,.3) 49%,
+            transparent 51%
+        );
+
+    background-size: 100px 100px;
+}
+
+.hero-content {
+    position: relative;
+
+    z-index: 2;
+
+    max-width: 1000px;
+
+    padding: 40px;
+}
+
+.article-category {
+    font-size: 8px;
+
+    letter-spacing: 4px;
+
+    margin-bottom: 30px;
+
+    color: #e0b995;
+}
+
+.article-hero h1 {
+    font-family:
+        "Playfair Display",
+        serif;
+
+    font-size:
+        clamp(60px, 9vw, 120px);
+
+    font-weight: 400;
+
+    line-height: .9;
+
+    letter-spacing: -5px;
+}
+
+.article-hero h1 em {
+    display: block;
+
+    color: #d4aa86;
+
+    font-style: italic;
+}
+
+.hero-subtitle {
+    max-width: 650px;
+
+    margin: 40px auto 0;
+
+    font-size: 14px;
+
+    line-height: 1.9;
+
+    color: rgba(255,255,255,.75);
+}
+
+.hero-bottom {
+    position: absolute;
+
+    bottom: 35px;
+
+    left: 6vw;
+    right: 6vw;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    font-size: 7px;
+
+    letter-spacing: 3px;
+
+    opacity: .65;
+}
+
+
+/* =========================================
+   ARTICLE
+========================================= */
+
+.article {
+    padding-top: 130px;
+}
+
+
+/* =========================================
+   INTRO
+========================================= */
+
+.article-introduction {
+    max-width: 1000px;
+
+    margin: 0 auto;
+
+    padding: 100px 40px 160px;
+
+    display: grid;
+
+    grid-template-columns: 100px 1fr;
+
+    gap: 60px;
+}
+
+.article-number,
+.section-index {
+    color: #9a5c45;
+
+    font-size: 8px;
+
+    letter-spacing: 3px;
+}
+
+.article-introduction > div {
+    max-width: 720px;
+}
+
+.article-introduction p:not(.lead) {
+    color: #77736c;
+
+    font-size: 15px;
+
+    line-height: 2;
+
+    margin-top: 25px;
+}
+
+.article-introduction .lead {
+    font-family:
+        "Playfair Display",
+        serif;
+
+    font-size: 30px;
+
+    line-height: 1.5;
+
+    color: #171716;
+}
+
+
+/* =========================================
+   ARTICLE SECTIONS
+========================================= */
+
+.article-section {
+    max-width: 1200px;
+
+    margin: 0 auto;
+
+    padding: 120px 40px;
+
+    display: grid;
+
+    grid-template-columns: 100px 1fr;
+
+    gap: 60px;
+}
+
+.section-content {
+    max-width: 800px;
+}
+
+.section-content h2 {
+    font-family:
+        "Playfair Display",
+        serif;
+
+    font-size: clamp(45px, 5vw, 70px);
+
+    font-weight: 400;
+
+    line-height: 1;
+
+    margin-bottom: 50px;
+}
+
+.section-content h2 em {
+    display: block;
+
+    color: #9a5c45;
+
+    font-style: italic;
+}
+
+.section-content > p {
+    color: #68655f;
+
+    font-size: 15px;
+
+    line-height: 2;
+
+    margin-bottom: 25px;
+}
+
+
+/* =========================================
+   IMAGES
+========================================= */
+
+.article-image {
+    margin: 70px 0;
+
+    width: 100%;
+}
+
+.image-placeholder {
+    height: 550px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: center;
+
+    align-items: center;
+
+    text-align: center;
+
+    color: rgba(255,255,255,.75);
+
+    background:
+        radial-gradient(
+            circle at center,
+            #a08a70,
+            #51473b
+        );
+}
+
+.image-placeholder span {
+    font-size: 7px;
+
+    letter-spacing: 4px;
+
+    margin-bottom: 15px;
+}
+
+.image-placeholder strong {
+    font-family:
+        "Playfair Display",
+        serif;
+
+    font-size: 35px;
+
+    font-weight: 400;
+}
+
+.image-placeholder.mosaic {
+    background:
+        repeating-linear-gradient(
+            45deg,
+            #77634d,
+            #77634d 15px,
+            #9a8266 15px,
+            #9a8266 30px
+        );
+}
+
+.article-image figcaption {
+    margin-top: 12px;
+
+    color: #88837b;
+
+    font-size: 8px;
+
+    letter-spacing: 1px;
+}
+
+
+/* =========================================
+   CIVILISATIONS
+========================================= */
+
+.civilisations {
+    margin-top: 60px;
+
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    border-top: 1px solid rgba(0,0,0,.12);
+}
+
+.civilisation {
+    padding: 35px 30px 35px 0;
+
+    border-bottom:
+        1px solid rgba(0,0,0,.12);
+}
+
+.civilisation:nth-child(even) {
+    padding-left: 30px;
+
+    border-left:
+        1px solid rgba(0,0,0,.12);
+}
+
+.civilisation span {
+    color: #9a5c45;
+
+    font-size: 8px;
+
+    letter-spacing: 2px;
+}
+
+.civilisation h3 {
+    margin-top: 18px;
+
+    font-family:
+        "Playfair Display",
+        serif;
+
+    font-size: 24px;
+
+    font-weight: 400;
+}
+
+.civilisation p {
+    margin-top: 15px;
+
+    color: #77736c;
+
+    font-size: 12px;
+
+    line-height: 1.8;
+}
+
+
+/* =========================================
+   DARK SECTION
+========================================= */
+
+.dark-section {
+    max-width: none;
+
+    padding-left: calc((100% - 1120px) / 2);
+    padding-right: calc((100% - 1120px) / 2);
+
+    background: #1d1b18;
+
+    color: white;
+}
+
+.dark-section .section-content > p {
+    color: #aaa59d;
+}
+
+.dark-section .section-index {
+    color: #c18d6d;
+}
+
+.dark-section .article-image figcaption {
+    color: #77736c;
+}
+
+.highlight {
+    border-left: 2px solid #9a5c45;
+
+    padding-left: 25px;
+
+    color: #c5beb4 !important;
+
+    font-family:
+        "Playfair Display",
+        serif;
+
+    font-size: 20px !important;
+
+    line-height: 1.6 !important;
+}
+
+
+/* =========================================
+   CONCLUSION
+========================================= */
+
+.conclusion {
+    max-width: 900px;
+
+    margin: 0 auto;
+
+    padding: 180px 40px;
+
+    text-align: center;
+}
+
+.conclusion h2 {
+    margin-top: 30px;
+
+    font-family:
+        "Playfair Display",
+        serif;
+
+    font-size: clamp(50px, 7vw, 85px);
+
+    font-weight: 400;
+
+    line-height: .95;
+}
+
+.conclusion h2 em {
+    display: block;
+
+    color: #9a5c45;
+
+    font-style: italic;
+}
+
+.conclusion > p:last-child,
+.conclusion > p:nth-child(3) {
+    max-width: 650px;
+
+    margin: 40px auto 0;
+
+    color: #77736c;
+
+    font-size: 14px;
+
+    line-height: 2;
+}
+
+
+/* =========================================
+   FOOTER
+========================================= */
+
+.article-footer {
+    padding: 80px 7vw 40px;
+
+    background: #171716;
+
+    color: white;
+
+    text-align: center;
+}
+
+.article-footer a {
+    display: inline-block;
+
+    padding-bottom: 7px;
+
+    border-bottom:
+        1px solid rgba(255,255,255,.4);
+
+    font-size: 8px;
+
+    letter-spacing: 2px;
+
+    transition: .3s;
+}
+
+.article-footer a:hover {
+    color: #d4aa86;
+
+    border-color: #d4aa86;
+}
+
+.article-footer p {
+    margin-top: 50px;
+
+    color: #555;
+
+    font-size: 7px;
+
+    letter-spacing: 3px;
+}
+
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media (max-width: 800px) {
+
+    .article-introduction,
+    .article-section {
+        grid-template-columns: 1fr;
+
+        gap: 30px;
+
+        padding-left: 25px;
+        padding-right: 25px;
+    }
+
+    .civilisations {
+        grid-template-columns: 1fr;
+    }
+
+    .civilisation:nth-child(even) {
+        padding-left: 0;
+
+        border-left: none;
+    }
+
+    .dark-section {
+        padding-left: 25px;
+        padding-right: 25px;
+    }
+
+    .hero-bottom {
+        left: 25px;
+        right: 25px;
+    }
+
+}
+
+@media (max-width: 500px) {
+
+    .article-nav {
+        padding: 0 20px;
+    }
+
+    .nav-title {
+        display: none;
+    }
+
+    .article-hero h1 {
+        letter-spacing: -2px;
+    }
+
+    .article-introduction .lead {
+        font-size: 24px;
+    }
+
+    .image-placeholder {
+        height: 350px;
+    }
+
+}
